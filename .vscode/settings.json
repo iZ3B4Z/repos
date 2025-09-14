@@ -1,0 +1,5 @@
+// User manual
+// #Run on bash
+// spelltoggle =  This option change spell checker between English and Spanish
+
+{ "cSpell.language": "en" }
